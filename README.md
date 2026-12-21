@@ -125,3 +125,25 @@ Statistical-Data-Analysis-Python/
 ## License
 
 MIT.
+
+
+---
+
+## 📸 Project Snapshot
+
+<p align="center">
+  <a href="https://marbdalftah72-spec.github.io/portfolio/">
+    <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:2563eb&height=180&section=header&text=Statistical%20Data%20Analysis&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Python%20%7C%20Pandas%20%7C%20EDA%20%7C%20Statistics&descAlignY=58&descSize=16" alt="Statistical Data Analysis project cover" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/marbdalftah72-spec/Statistical-Data-Analysis-Python">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=marbdalftah72-spec&repo=Statistical-Data-Analysis-Python&theme=tokyonight&hide_border=true" alt="Statistical Data Analysis repository card" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://marbdalftah72-spec.github.io/portfolio/">🌐 Portfolio</a> ·
+  <a href="https://github.com/marbdalftah72-spec">🐙 GitHub Profile</a>
+</p>
